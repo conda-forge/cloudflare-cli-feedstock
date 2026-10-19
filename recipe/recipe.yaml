@@ -38,6 +38,7 @@ build:
 
 requirements:
   build:
+    - ${{ stdlib('c') }}
     - nodejs
     - pnpm
     - pnpm-licenses

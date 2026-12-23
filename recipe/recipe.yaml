@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.3.0"
+  version: "1.4.0"
   npm_version: ${{ version | replace("b", "-beta.") }}
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/cf/-/cf-${{ npm_version }}.tgz
-  sha256: 55db9f74243d0606c59734f736b5466b61023c7be60b4ba0ed0f12ced7932099
+  sha256: a7a2f64e0043575a95d843e843a4d09d23a216852ddc2ff5123383733ea90ec5
 
 build:
   number: 0
